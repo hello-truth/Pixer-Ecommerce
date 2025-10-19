@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+vendor/
+.env*
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/storage/*.key
+.phpunit.result.cache
+*.sqlite
+*.db
+.cache/
+.tmp/
